@@ -1,0 +1,133 @@
+*{
+       font-family:Perpetua;
+}
+h1{
+       font-size:45px;
+       color: #4b0082;
+    
+    
+}
+body {
+  text-align: center;
+  margin: 0;
+  min-height: 100vh;
+ background: linear-gradient(150deg, #fbc2eb, #a6c1ee);
+
+}
+
+        
+     .btn{
+                margin:10px;
+                font-size:40px;
+                border: 4px solid black;
+               background-color: #f472b6;
+               color:white;
+                cursor:pointer;
+                border-radius:10px;
+
+
+              }
+   .btn:hover{
+                       background-color:grey;
+                         color:white;
+                      background-color:#ec4899;
+                   }
+  .ff{
+            border:3px solid black;
+           margin:0 auto;
+          padding:30px;
+          width:30%;
+         border-radius:30px;
+         background-color:white;
+}
+input[type=text]{
+                    font-size:34px;
+                    border: 2px solid #8b5cf6;
+}
+input[type=number]{
+                  font-size:34px; 
+                  border: 2px solid #8b5cf6;
+}
+h2{
+        font-size:38px;
+}
+@media screen and (max-width: 1024px) {
+  h1 {
+    font-size: 38px;
+  }
+
+  .btn {
+    font-size: 32px;
+    padding: 10px 15px;
+  }
+
+  .ff {
+    width: 60%;
+    padding: 25px;
+    border-radius: 20px;
+  }
+
+  input[type=text],
+  input[type=number] {
+    font-size: 28px;
+    padding: 8px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  h1 {
+    font-size: 32px;
+  }
+
+  .btn {
+    font-size: 28px;
+    padding: 8px 12px;
+  }
+
+  .ff {
+    width: 80%;
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  input[type=text],
+  input[type=number] {
+    font-size: 24px;
+    padding: 6px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  .btn {
+    font-size: 24px;
+    padding: 6px 10px;
+  }
+
+  .ff {
+    width: 90%;
+    padding: 15px;
+    border-radius: 15px;
+  }
+
+  input[type=text],
+  input[type=number] {
+    font-size: 20px;
+    padding: 5px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+}
